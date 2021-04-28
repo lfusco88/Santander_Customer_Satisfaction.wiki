@@ -13,4 +13,4 @@
 ## -Carregamento dos dados de treino e dados de teste (dados brutos):
   ### Analise Exploratória:
 ###     Estatística Descritiva:
-###       Entendendo os dados, tamanho dos dados, tipos de dados de cada atributo, balanceamento ce classes da variável TARGET#  
+###       Entendendo os dados, tamanho dos dados, tipos de dados de cada atributo, balanceamento das classes da variável TARGET.  
